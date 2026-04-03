@@ -26,9 +26,6 @@ A responsive finance dashboard to track income, expenses, and spending patterns 
 
 ## 📸 Screenshots
 
-Screenshots
-![Dashboard](./screenshots/dashboard.png)
-![Dark Mode](./screenshots/darkmode.png)
 
 ## ⚙️ Setup
 
