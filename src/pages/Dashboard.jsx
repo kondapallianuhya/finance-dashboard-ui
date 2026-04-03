@@ -88,7 +88,8 @@ const Dashboard = () => {
 
       
       <FilterBar />
-
+         
+        <h2 className="text-xl font-semibold mt-6">Transactions</h2>
       
       <TransactionTable dark={dark} />
 

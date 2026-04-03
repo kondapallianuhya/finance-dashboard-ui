@@ -47,7 +47,9 @@ const TransactionTable = ({ dark }) => {
                     : "border-b hover:bg-gray-100"
                 }`}
               >
-                <td className="p-3">{t.date}</td>
+                <td className="p-3">
+                  {new Date(t.date).toLocaleDateString()}
+                </td>
                 <td className="p-3">{t.amount}</td>
                 <td className="p-3">{t.category}</td>
                 <td className="p-3">{t.type}</td>

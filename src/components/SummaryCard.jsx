@@ -13,7 +13,7 @@ const SummaryCard = ({ title, value, dark }) => {
         {title}
       </h2>
 
-      <p className="text-2xl font-bold mt-2">{value}</p>
+      <p className="text-2xl font-bold mt-2">₹ {value}</p>
     </div>
   );
 };
